@@ -180,6 +180,10 @@ h1 {
 	text-transform: uppercase;
 }
 
+a {
+	color: beige;
+}
+
 h2 {
 	color: beige;
 	text-align: center;
@@ -190,6 +194,10 @@ h2 {
 	transform: translateX(-50%);
 	text-transform: uppercase;
 	font-size: 30px;
+}
+
+p {
+	color: beige;
 }
 
 .content {
@@ -211,3 +219,6 @@ h2 {
 	margin-top:0;
 }
 
+form {
+	color: beige;
+}
